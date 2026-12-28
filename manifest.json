@@ -1,0 +1,9 @@
+{
+ "launcher": {
+  "version": "1.0.0",
+  "size": 66871995,
+  "sha256": "9329361e293ac1fcbb083a2e7e5bd58aae1a5ec4dedcef6e5e748f1dad796750",
+  "notes": "Primera versión: alarma en el móvil y aviso en Discord cuando raidean tu base o la de tu clan (español e inglés).",
+  "url": "https://github.com/cristiancordova1207/Raid-Alert-Releases/releases/download/v1.0.0/Raid-Alert-1.0.0.zip"
+ }
+}
