@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.2.0",
-  "size": 66877349,
-  "sha256": "75dde287c436aae266f3e04ab4b3c551273ce2ec6d111c57e202b39ac8855a96",
-  "notes": "Discord con la foto de Rob Run, el lugar de la base raideada y tu servidor.",
-  "url": "https://github.com/cristiancordova1207/Raid-Alert-Releases/releases/download/v1.2.0/Raid-Alert-1.2.0.zip"
+  "version": "1.2.1",
+  "size": 66877363,
+  "sha256": "d2e27383945953084bf1970eb306cb50f76568bd01096e48484cd8aae2fcc829",
+  "notes": "La tarjeta de Discord vuelve a mostrar Objetivo, Hora y Hace.",
+  "url": "https://github.com/cristiancordova1207/Raid-Alert-Releases/releases/download/v1.2.1/Raid-Alert-1.2.1.zip"
  }
 }
