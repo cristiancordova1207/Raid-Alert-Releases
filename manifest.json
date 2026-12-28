@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.2.1",
-  "size": 66877363,
-  "sha256": "d2e27383945953084bf1970eb306cb50f76568bd01096e48484cd8aae2fcc829",
-  "notes": "La tarjeta de Discord vuelve a mostrar Objetivo, Hora y Hace.",
-  "url": "https://github.com/cristiancordova1207/Raid-Alert-Releases/releases/download/v1.2.1/Raid-Alert-1.2.1.zip"
+  "version": "1.3.0",
+  "size": 66882565,
+  "sha256": "56b4cd52f5270e23d0e426d5c7e6959f4e679270bfac514c9d6b626bda7fff4a",
+  "notes": "Entiende los seis idiomas de Rob Run y avisa también con el chat del clan.",
+  "url": "https://github.com/cristiancordova1207/Raid-Alert-Releases/releases/download/v1.3.0/Raid-Alert-1.3.0.zip"
  }
 }
