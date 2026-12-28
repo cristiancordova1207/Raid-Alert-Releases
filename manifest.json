@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.1.0",
-  "size": 66874644,
-  "sha256": "c04e5fc5ced44af4395b7723a1e14c88dfda495d8a3de9f67106e412f7436a30",
-  "notes": "Mensaje de Discord nuevo, duración de la alarma configurable y ventana «Apagar alarma» al instante.",
-  "url": "https://github.com/cristiancordova1207/Raid-Alert-Releases/releases/download/v1.1.0/Raid-Alert-1.1.0.zip"
+  "version": "1.2.0",
+  "size": 66877349,
+  "sha256": "75dde287c436aae266f3e04ab4b3c551273ce2ec6d111c57e202b39ac8855a96",
+  "notes": "Discord con la foto de Rob Run, el lugar de la base raideada y tu servidor.",
+  "url": "https://github.com/cristiancordova1207/Raid-Alert-Releases/releases/download/v1.2.0/Raid-Alert-1.2.0.zip"
  }
 }
